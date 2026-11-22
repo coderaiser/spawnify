@@ -1,0 +1,7 @@
+{
+    "rules": {
+        "nodejs/declare": ["on", {
+            "dismiss": ["setImmediate"]
+        }]
+    }
+}
