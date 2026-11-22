@@ -22,7 +22,7 @@
     "node": ">=16"
   },
   "dependencies": {
-    "glob": "^10.3.3",
+    "glob": "^14.0.6",
     "tildify": "^2.0.0",
     "try-catch": "^3.0.0",
     "untildify": "^4.0.0",
