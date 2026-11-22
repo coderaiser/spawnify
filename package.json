@@ -33,7 +33,7 @@
     "eslint-plugin-n": "^18.5.0",
     "eslint-plugin-putout": "^31.5.0",
     "madrun": "^13.0.4",
-    "putout": "^31.0.5"
+    "putout": "^42.26.3"
   },
   "publishConfig": {
     "access": "public"
