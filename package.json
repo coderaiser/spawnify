@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "eslint": "^10.15.0",
-    "eslint-plugin-n": "^16.0.1",
+    "eslint-plugin-n": "^18.5.0",
     "eslint-plugin-putout": "^19.0.4",
     "madrun": "^9.3.1",
     "putout": "^31.0.5"
