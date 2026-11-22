@@ -1,17 +1,20 @@
 {
   "name": "spawnify",
   "version": "8.0.1",
-  "type": "commonjs",
+  "type": "module",
   "author": "coderaiser <mnemonic.enemy@gmail.com> (https://github.com/coderaiser)",
   "description": "Create new processes, change directories, auto switch between spawn and exec",
   "homepage": "http://github.com/coderaiser/spawnify",
   "scripts": {
     "lint": "madrun lint",
-    "fix:lint": "madrun fix:lint"
+    "fix:lint": "madrun fix:lint",
+    "test": "madrun test",
+    "coverage": "madrun coverage",
+    "report": "madrun report"
   },
   "repository": {
     "type": "git",
-    "url": "git://github.com/coderaiser/spawnify.git"
+    "url": "git+https://github.com/coderaiser/spawnify.git"
   },
   "license": "MIT",
   "main": "lib/spawnify.js",
@@ -19,12 +22,13 @@
     "spawnify": "bin/spawnify.js"
   },
   "engines": {
-    "node": ">=16"
+    "node": ">=22"
   },
   "dependencies": {
     "glob": "^14.0.6",
     "tildify": "^3.0.0",
     "try-catch": "^4.1.1",
+    "try-to-catch": "^4.1.0",
     "untildify": "^6.0.0",
     "win32": "^8.1.0"
   },
@@ -33,7 +37,9 @@
     "eslint-plugin-n": "^18.5.0",
     "eslint-plugin-putout": "^31.5.0",
     "madrun": "^13.0.4",
-    "putout": "^42.26.3"
+    "putout": "^42.26.3",
+    "superc8": "^12.7.0",
+    "supertape": "^13.6.2"
   },
   "publishConfig": {
     "access": "public"

@@ -53,6 +53,7 @@ spawn.on('close', () => {
 spawn.on('exit', () => {
     console.log('process closed');
 });
+
 ```
 
 ## License

@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 
-'use strict';
+import process from 'node:process';
+import spawnify from '../lib/spawnify.js';
 
 let spawn;
-const spawnify = require('../');
 const argv = process.argv.slice(2);
 const command = argv.join(' ');
 
