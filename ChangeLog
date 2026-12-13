@@ -1,3 +1,20 @@
+2026.12.13, v8.0.2
+
+feature:
+- 42a271f spawnify: glob v15.0.3
+- d729265 spawnify: eslint-plugin-putout v32.0.0
+- 509cc59 migrate: to ESM
+- 7aebda4 spawnify: win32 v8.1.0
+- 51a08fc spawnify: untildify v6.0.0
+- b7a1b31 spawnify: try-catch v4.1.1
+- 27a8923 spawnify: tildify v3.0.0
+- 9af2dc4 spawnify: putout v42.26.3
+- 6b860ea spawnify: madrun v13.0.4
+- d7b2c8c spawnify: glob v14.0.6
+- 0f91fd8 spawnify: eslint-plugin-putout v31.5.0
+- 890c8b9 spawnify: eslint-plugin-n v18.5.0
+- 65e3827 spawnify: eslint v10.15.0
+
 2023.08.10, v8.0.1
 
 fix:
