@@ -35,6 +35,7 @@ spawn.on('data', (data) => {
 /* not mandatory */
 spawn.on('start', () => {
     console.log('process has been started');
+    
     // kill process after start
     spawn.kill();
 });
@@ -53,7 +54,6 @@ spawn.on('close', () => {
 spawn.on('exit', () => {
     console.log('process closed');
 });
-
 ```
 
 ## License

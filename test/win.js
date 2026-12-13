@@ -20,6 +20,7 @@ const run = (scenario) => {
 test('spawnify: windows: cd: upper case', (t) => {
     const {paths, errors} = run('cd-upper');
     const result = [paths, errors];
+    
     const expected = [
         ['/tmp'],
         [],

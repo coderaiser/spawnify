@@ -106,6 +106,7 @@ test('spawnify: stdio ignore: no streams', async (t) => {
     });
     
     const result = [started, data];
+    
     const expected = [
         true,
         [],
@@ -404,6 +405,7 @@ test('spawnify: _setListeners: exit and close', (t) => {
 test('spawnify: cd: absolute path', async (t) => {
     const {paths, errors} = await run('cd /tmp');
     const result = [paths, errors];
+    
     const expected = [
         ['/tmp'],
         [],
@@ -431,6 +433,7 @@ test('spawnify: cd: relative path', async (t) => {
     });
     
     const result = [paths, errors];
+    
     const expected = [
         [`${root}/test`],
         [],
@@ -443,6 +446,7 @@ test('spawnify: cd: relative path', async (t) => {
 test('spawnify: cd: and command', async (t) => {
     const {data, paths} = await run('cd /tmp && echo hi');
     const result = [data, paths];
+    
     const expected = [
         ['hi\n'],
         ['/tmp'],
@@ -464,6 +468,7 @@ test('spawnify: cd: quoted path', async (t) => {
 test('spawnify: cd: not exist: error and no path', async (t) => {
     const {paths, errors} = await run('cd /nonexistent-spawnify-dir');
     const result = [paths, errors.length > 0];
+    
     const expected = [
         [],
         true,
@@ -476,6 +481,7 @@ test('spawnify: cd: not exist: error and no path', async (t) => {
 test('spawnify: cd: wildcard', async (t) => {
     const {paths, errors} = await run('cd /tm*');
     const result = [paths.length, errors];
+    
     const expected = [
         1,
         [],
@@ -488,6 +494,7 @@ test('spawnify: cd: wildcard', async (t) => {
 test('spawnify: cd: wildcard: nothing found', async (t) => {
     const {paths, errors} = await run('cd /nonexistent-spawnify-*');
     const result = [paths, errors.length > 0];
+    
     const expected = [
         [],
         true,
@@ -501,6 +508,7 @@ test('spawnify: cd: wildcard: pattern is too long', async (t) => {
     const pattern = '?'.repeat(70_000);
     const {paths, errors} = await run(`cd /${pattern}`);
     const result = [paths, errors.length > 0];
+    
     const expected = [
         [],
         true,

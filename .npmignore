@@ -1,8 +1,11 @@
-.*
 *.swp
+*.log
+*.config.*
+*.lock
+
+.*
 
 madrun.js
 
-yarn-error.log
 coverage
 test
